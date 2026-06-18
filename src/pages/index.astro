@@ -1,0 +1,28 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Hola, soy Adrián Quella</h1>
+			<p>
+				Bienvenido a mi espacio personal. Aquí documento mi proceso de aprendizaje, 
+				los proyectos que voy construyendo y mis reflexiones sobre tecnología.
+			</p>
+			<p>
+				Mi objetivo es aprender haciendo y compartir lo que descubro en el camino. 
+				Puedes encontrar mi código y mis contribuciones en mi <a href="https://github.com/TU_USUARIO">GitHub</a>.
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>
